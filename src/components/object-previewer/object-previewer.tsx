@@ -23,7 +23,7 @@ const ObjectPreviewer = () => {
   const createPreviews = async () => {
     if (!modelsList) return;
 
-    const previewsListPromises = Array.from(modelsList).map((file, index) => {
+    const previewsListPromises = Array.from(modelsList).map((_, index) => {
       return getPreviewFromGlbModel({ viewerId: `${index}_model_id` }).then(
         (res) => res
       );

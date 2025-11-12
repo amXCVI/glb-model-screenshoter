@@ -11,6 +11,7 @@ const ModelPreview = ({
 }) => {
   return (
     <div className={`border rounded-2xl ${className}`}>
+      {/* @ts-ignore */}
       <model-viewer
         src={src}
         id={id}
@@ -23,7 +24,7 @@ const ModelPreview = ({
         ar-status="not-presenting"
         ar-modes="webxr scene-viewer quick-look"
         style={{ width: "100%", height: "100%", display: "flex" }}
-        class={"ar-model-preview"}
+        className={"ar-model-preview"}
       />
     </div>
   );
